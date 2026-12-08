@@ -1,0 +1,120 @@
+Branche,activite,secteur2,TYPE,type,forme,DEPARTEMENT,financement,financement2,effectif_brut,duree,fermeture,POIDS_REDRESS2
+BTP,Production,Autres_secteurs,SOCIETE UNIPERSONNELLE A RESPONSABILITE LIMITEE (SUARL),Societe_ou_GIE,Personne morale,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,15.0,6,0,1
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,SOCIETE A RESPONSABILITE LIMITEE (SARL),Societe_ou_GIE,Personne morale,DAGANA,Pret_bancaire,Pret_bancaire,57.0,6,0,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,PODOR,Pret_bancaire,Pret_bancaire,1.0,6,0,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,2,1,1
+Transport,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Fonds_propres_seuls,Autres_financements,5.0,6,0,1
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,PODOR,Pret_bancaire,Pret_bancaire,2.0,6,0,1
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,PODOR,Fonds_propres_seuls,Autres_financements,3.0,6,0,18
+Transport,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,6.0,6,0,1
+Transport,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,2,1,1
+Telecommunication,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,4.0,6,0,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,2.0,2,0,31
+Transport,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Autres_sources,Autres_financements,0.0,3,1,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,6,0,31
+Telecommunication,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,8.0,5,0,1
+Services Fournies aux Entreprises,Services,Services,SOCIETE UNIPERSONNELLE A RESPONSABILITE LIMITEE (SUARL),Societe_ou_GIE,Personne morale,DAGANA,Autres_sources,Autres_financements,7.0,6,0,1
+Telecommunication,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,3,1,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,21.0,6,0,31
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,PODOR,Pret_bancaire,Pret_bancaire,11.0,6,0,18
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Pret_bancaire,Pret_bancaire,2.0,4,0,31
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,8.0,6,0,1
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,6,0,18
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,PODOR,Pret_bancaire,Pret_bancaire,7.0,3,1,18
+Transport,Services,Services,SOCIETE UNIPERSONNELLE A RESPONSABILITE LIMITEE (SUARL),Societe_ou_GIE,Personne morale,SAINT LOUIS,Pret_bancaire,Pret_bancaire,4.0,4,1,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,12.0,5,1,1
+Transport,Services,Services,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,9.0,6,0,1
+"Services Personnels, Divers",Services,Services,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,SAINT LOUIS,Pret_bancaire,Pret_bancaire,8.0,0,0,15
+Industries Textiles,Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,6.0,6,0,1
+Transport,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,1,1,1
+Industries Alimentaires,Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Pret_bancaire,Pret_bancaire,2.0,1,0,1
+Telecommunication,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,1,1,1
+Telecommunication,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,3,1,1
+BTP,Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,3,0,44
+Industries Textiles,Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,6,0,1
+"Hotels, Bars et Restaurants",Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,4.0,2,1,1
+Industries Textiles,Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Autres_sources,Autres_financements,1.0,6,0,1
+"Hotels, Bars et Restaurants",Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,6.0,6,0,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Autres_sources,Autres_financements,2.0,5,0,31
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,3.0,5,0,1
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,DAGANA,Fonds_propres_seuls,Autres_financements,2.0,4,1,18
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,DAGANA,Fonds_propres_seuls,Autres_financements,19.0,4,0,18
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,PODOR,Fonds_propres_seuls,Autres_financements,1.0,6,0,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,3.0,6,0,1
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,PODOR,Pret_bancaire,Pret_bancaire,28.0,5,0,18
+Telecommunication,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,2.0,1,1,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Autres_sources,Autres_financements,1.0,6,0,1
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,SAINT LOUIS,Autres_sources,Autres_financements,5.0,1,1,18
+Industries Alimentaires,Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Pret_bancaire,Pret_bancaire,26.0,6,0,1
+Telecommunication,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Fonds_propres_seuls,Autres_financements,1.0,6,0,1
+Commerce,Commerce,Autres_secteurs,SOCIETE UNIPERSONNELLE A RESPONSABILITE LIMITEE (SUARL),Societe_ou_GIE,Personne morale,SAINT LOUIS,Pret_bancaire,Pret_bancaire,10.0,6,0,1
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Fonds_propres_seuls,Autres_financements,3.0,6,0,18
+Telecommunication,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Pret_bancaire,Pret_bancaire,1.0,6,0,1
+Autres Industries,Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,20.0,3,0,43
+Telecommunication,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,8.0,6,0,1
+Telecommunication,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,6,0,1
+"Hotels, Bars et Restaurants",Services,Services,SOCIETE A RESPONSABILITE LIMITEE (SARL),Societe_ou_GIE,Personne morale,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,10.0,2,1,1
+"Hotels, Bars et Restaurants",Services,Services,SOCIETE A RESPONSABILITE LIMITEE (SARL),Societe_ou_GIE,Personne morale,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,8.0,2,1,1
+Services Fournies aux Entreprises,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Autres_sources,Autres_financements,0.0,2,1,36
+Telecommunication,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,6.0,4,0,1
+Industries Textiles,Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Autres_sources,Autres_financements,1.0,4,0,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Pret_bancaire,Pret_bancaire,1.0,0,0,31
+Telecommunication,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,14.0,6,0,1
+Industries Textiles,Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,6.0,5,0,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,2.0,6,0,31
+Commerce,Commerce,Autres_secteurs,SOCIETE UNIPERSONNELLE A RESPONSABILITE LIMITEE (SUARL),Societe_ou_GIE,Personne morale,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,14.0,6,0,1
+Telecommunication,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,12.0,5,0,1
+Transport,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Pret_bancaire,Pret_bancaire,1.0,1,1,1
+Transport,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,1,1,1
+"Hotels, Bars et Restaurants",Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Pret_bancaire,Pret_bancaire,14.0,5,0,1
+"Hotels, Bars et Restaurants",Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,8.0,6,0,1
+Telecommunication,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,5,0,1
+Transport,Services,Services,SOCIETE A RESPONSABILITE LIMITEE (SARL),Societe_ou_GIE,Personne morale,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,2.0,6,0,1
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,DAGANA,Autres_sources,Autres_financements,4.0,6,0,18
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,DAGANA,Fonds_propres_seuls,Autres_financements,3.0,6,0,18
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Fonds_propres_seuls,Autres_financements,1.0,6,0,1
+Telecommunication,Services,Services,SOCIETE A RESPONSABILITE LIMITEE (SARL),Societe_ou_GIE,Personne morale,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,68.0,6,0,1
+Industries Textiles,Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,2.0,6,0,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Fonds_propres_seuls,Autres_financements,1.0,6,0,31
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,6,0,31
+Services Fournies aux Entreprises,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,6,0,36
+Telecommunication,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,6,0,1
+Commerce,Commerce,Autres_secteurs,SOCIETE A RESPONSABILITE LIMITEE (SARL),Societe_ou_GIE,Personne morale,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,3.0,6,0,1
+Services Fournies aux Entreprises,Services,Services,SOCIETE UNIPERSONNELLE A RESPONSABILITE LIMITEE (SUARL),Societe_ou_GIE,Personne morale,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,0.0,2,1,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,5,0,31
+"Hotels, Bars et Restaurants",Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,6.0,2,0,1
+Industries Alimentaires,Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,6,0,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Pret_bancaire,Pret_bancaire,4.0,6,0,31
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Fonds_propres_seuls,Autres_financements,2.0,6,0,31
+"Hotels, Bars et Restaurants",Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Pret_bancaire,Pret_bancaire,1.0,6,0,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Fonds_propres_seuls,Autres_financements,2.0,3,0,31
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,31.0,5,0,18
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,PODOR,Autres_sources,Autres_financements,11.0,6,0,18
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Pret_bancaire,Pret_bancaire,2.0,6,0,31
+Telecommunication,Services,Services,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,10.0,6,0,1
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Pret_bancaire,Pret_bancaire,1.0,2,1,18
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,SOCIETE A RESPONSABILITE LIMITEE (SARL),Societe_ou_GIE,Personne morale,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,6,0,18
+"Services Personnels, Divers",Services,Services,SOCIETE UNIPERSONNELLE A RESPONSABILITE LIMITEE (SUARL),Societe_ou_GIE,Personne morale,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,16.0,6,0,15
+"Services Personnels, Divers",Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Pret_bancaire,Pret_bancaire,4.0,5,0,1
+Transport,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Pret_bancaire,Pret_bancaire,2.0,4,1,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,5,0,31
+"Hotels, Bars et Restaurants",Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Fonds_propres_seuls,Autres_financements,4.0,6,0,1
+Industries Textiles,Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Pret_bancaire,Pret_bancaire,2.0,6,0,1
+Industries Alimentaires,Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,4,0,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Autres_sources,Autres_financements,1.0,0,0,31
+Industries Alimentaires,Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,3.0,5,0,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,2.0,6,0,31
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Fonds_propres_seuls,Autres_financements,3.0,6,0,31
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,SAINT LOUIS,Autres_sources,Autres_financements,18.0,6,0,18
+Telecommunication,Services,Services,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,6.0,2,0,1
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Pret_bancaire,Pret_bancaire,2.0,5,0,18
+"Services Personnels, Divers",Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,3.0,6,0,15
+Commerce,Commerce,Autres_secteurs,SOCIETE UNIPERSONNELLE A RESPONSABILITE LIMITEE (SUARL),Societe_ou_GIE,Personne morale,DAGANA,Fonds_propres_seuls,Autres_financements,1.0,3,1,1
+Transport,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Pret_bancaire,Pret_bancaire,2.0,3,0,1
+Transport,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,6,0,1
+Transport,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,4.0,6,0,1
+"Agriculture, Elevage et Peche",Production,Autres_secteurs,GROUPEMENT D'INTERET ECONOMIQUE (GIE),Societe_ou_GIE,Personne morale,DAGANA,Fonds_propres_seuls,Autres_financements,30.0,3,0,18
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Fonds_propres_seuls,Autres_financements,1.0,6,0,31
+Transport,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,SAINT LOUIS,Fonds_propres_seuls,Autres_financements,1.0,5,0,1
+Commerce,Commerce,Autres_secteurs,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Fonds_propres_seuls,Autres_financements,3.0,6,0,31
+Transport,Services,Services,ENTREPRISE INDIVIDUELLE,Entreprise_individuelle,Personne physique,DAGANA,Autres_sources,Autres_financements,5.0,6,0,1
